@@ -80,7 +80,6 @@
 ## 二、存储服务
 
 ### 💾 数据库支持
-- SQLite数据库
 - MySQL数据库
 - PostgreSQL数据库
 - SQL Server数据库
