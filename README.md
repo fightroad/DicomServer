@@ -27,6 +27,7 @@
 
 - 标准DICOM Modality Worklist实现
 - 多数据源支持（数据库、API接口）
+- 支持 MPPS（N-CREATE/N-SET）
 - 自动中英文字符集转换
 - 多节点配置管理
 - 请求权限控制
@@ -43,12 +44,25 @@
 
 ### 🌐 DicomWeb 服务接口
 
-#### WADO 服务
+#### WADO-URI 服务
 - 标准WADO-URI协议支持
 - 支持多帧图像切片处理
 - 支持图像匿名化处理
 - 支持JPEG/DICOM格式输出
 - 支持图像实时转码传输
+- 支持签名认证
+
+#### WADO-RS 服务
+- 标准 DICOMweb WADO-RS 协议支持
+- 支持 study/series/instance/frames 检索
+- 支持序列 metadata 与 thumbnail 获取
+- 支持 Accept/transfer-syntax 协商与转码
+- 支持签名认证
+
+#### QIDO-RS 服务
+- 标准 DICOMweb QIDO-RS 协议支持
+- 支持 studies/series/instances 条件检索
+- 支持 fuzzy matching 与分页参数（offset/limit）
 - 支持签名认证
 
 #### STOW-RS 服务
